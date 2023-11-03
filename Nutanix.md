@@ -4,3 +4,5 @@ Leader in market
 
 # HA, DR
 https://www.nutanix.com/blog/nutanix-dr-multi-site-recovery
+
+[Product:DRaaS](https://www.nutanix.com/products/nutanix-cloud-infrastructure/disaster-recovery)
